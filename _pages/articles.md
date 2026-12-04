@@ -7,8 +7,6 @@ classes: wide
 
 You can also find my articles on [my Google Scholar profile](https://scholar.google.com.tw/citations?user=ZkDKsLsAAAAJ&hl=en)
 
-**74** peer-reviewed publications, including **9** as first author, **2** as co-first author and **6** as corresponding or co-corresponding author.
-
 † co-first author; \* corresponding or co-corresponding author
 
 **2026**
