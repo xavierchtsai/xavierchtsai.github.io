@@ -28,6 +28,8 @@ classes: wide
 **Awards**
 ---
 - 2025: DKSH Young Investigator Award (Annual Meeting of Taiwan Society of Hematology)
+-	2024: Travel Award, International Congress of BMT 2024
+-	2024: Travel Award, 86th Annual Meeting of Japanese Society of Hematology
 -	2024: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
 -	2022: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
 -	2020: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
@@ -46,4 +48,8 @@ classes: wide
 -	2014: ASH Abstract Achievement Award, 56th Congress of American Society of Hematology
 -	2014: Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
 -	2014: Award for Best Abstract, 5th International Hematologic Malignancies Conference: Bridging the Gap
+-	2014: Annual Outstanding Resident Representative, Department of Internal Medicine, National Taiwan University Hospital
+-	2013: Annual Outstanding Resident Representative, Department of Internal Medicine, National Taiwan University Hospital
+-	2012: Annual Outstanding Resident Representative, Department of Internal Medicine, National Taiwan University Hospital
 -	2011: Award for Best Resident, 林和惠醫師紀念基金會
+-	2010: University Presidential Award (top 5% of class), National Taiwan University
