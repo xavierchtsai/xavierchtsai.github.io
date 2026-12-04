@@ -11,8 +11,8 @@ classes: wide
 -	2026 Aug-present. Associate professor, Department of Internal Medicine, College of Medicine, National Taiwan University
 -	2022 Feb-2026 Jul. Assistant professor, Department of Internal Medicine, College of Medicine, National Taiwan University
 -	2017 Aug-2022 Jan. Lecturer, Department of Internal Medicine, College of Medicine, National Taiwan University<br><br>
-- 2025 May-present. Director, Taiwan Society of Blood and Marrow Transplantation
--	2022 Aug-2025 Apr. Secretary general, Taiwan Society of Blood and Marrow Transplantation
+- 2025 Apr-present. Director, Taiwan Society of Blood and Marrow Transplantation
+-	2022 Aug-2025 May. Secretary general, Taiwan Society of Blood and Marrow Transplantation
 -	2019 May-2022 Aug. Deputy secretary general, Taiwan Society of Blood and Marrow Transplantation <br><br>
 
 **Education and training**

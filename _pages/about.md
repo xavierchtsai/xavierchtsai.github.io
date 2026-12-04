@@ -15,15 +15,6 @@ He received his Ph.D. from the [Genome and Systems Biology Degree Program](https
 
 He obtained his M.D. from [National Taiwan University](https://www.mc.ntu.edu.tw/med/Index.action) and completed residency training in internal medicine and a fellowship in hematology at National Taiwan University Hospital. <br>
 
-## News
-
-* **Nov 2026**: Our registry study on [risk-adapted donor selection in AML](https://pubmed.ncbi.nlm.nih.gov/42994757/) is published in *Transplantation and Cellular Therapy*.
-* **Sep 2026**: Our study on [clonal trajectories of *FLT3*-ITD in relapsed AML](https://pubmed.ncbi.nlm.nih.gov/42770524/) is published in *Hematological Oncology*.
-* **Aug 2026**: Promoted to Associate Professor, Department of Internal Medicine, National Taiwan University College of Medicine.
-* **2026**: Invited talks at the Asia Pacific Blood and Marrow Transplantation Annual Meeting (Manila) and the Asian Bone Marrow Failure Syndromes Symposium (Seoul).
-* **Nov 2025**: The [Taiwan consensus on pulmonary chronic GVHD](https://pubmed.ncbi.nlm.nih.gov/40926299/), a joint statement of TBMT and TSPCCM, is published in *British Journal of Haematology*.
-* **2025**: Became Director of the Taiwan Society of Blood and Marrow Transplantation, and received the DKSH Young Investigator Award from the Taiwan Society of Hematology.
-
 ## Selected recent publications
 
 * **<u>Tsai CH</u>**, et al. [Risk-adapted donor selection in patients with acute myeloid leukemia.](https://pubmed.ncbi.nlm.nih.gov/42994757/) *Transplant Cell Ther.* 2026.<br>
