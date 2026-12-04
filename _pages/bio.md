@@ -19,7 +19,7 @@ classes: wide
 ---
 - 2016-2021 Ph.D. in Genome and Systems Biology Degree Program, National Taiwan University and Academia Sinica <br>
 *Thesis: Applying Next-generation Sequencing to Explore the Risk Stratification in Acute Myeloid Leukemia Patients*
-- 2014-2016 MS.c. in Graduate Institute of Clinical Medicine, National Taiwan University <br>
+- 2014-2016 M.Sc. in Graduate Institute of Clinical Medicine, National Taiwan University <br>
 *Thesis: The Clinical Implication and Prognostic Impact of Dynamic Genetic Evolution in Myelodysplastic Syndrome*
 - 2013 Jul-2015 Jun. Fellowship training in hematology at National Taiwan University Hospital
 - 2010 Jul-2013 Jun. Residency training in general internal medicine at National Taiwan University Hospital
@@ -27,23 +27,23 @@ classes: wide
 
 **Awards**
 ---
-- 2025- Award for DKSH Young Investigator Award (Annual Meeting of Taiwan Society of Hematology)
--	2024- Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
--	2022- Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
--	2020- Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
--	2020- Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
--	2020- Award of Physician Scientist: Yuanta Cultural and Educational Foundation 
--	2019- ASH Abstract Achievement Award, 61st Congress of American Society of Hematology
--	2019- Travel Award, Asia-Pacific BMT 2019 and International Congress of BMT 2019
--	2019- Travel Award, 81st Annual Meeting of Japanese Society of Hematology
--	2018- Travel Award, International Congress of BMT 2018
--	2018- Award for Sysmex Precision Medicine (Annual Meeting of Taiwan Society of Hematology)
--	2017- Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
--	2016- Travel Award, 78th Annual Meeting of Japanese Society of Hematology
--	2016- Award for Distinguished Scientific Research (Master Program, National Taiwan University, College of Medicine)
--	2015- Travel Award, 77th Annual Meeting of Japanese Society of Hematology
--	2015- Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
--	2014- ASH Abstract Achievement Award, 56th Congress of American Society of Hematology
--	2014- Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
--	2014- Award for Best Abstract, 5th International Hematologic Malignancies Conference: Bridging the Gap
--	2011- Award for Best Resident, 林和惠醫師紀念基金會
+- 2025: DKSH Young Investigator Award (Annual Meeting of Taiwan Society of Hematology)
+-	2024: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
+-	2022: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
+-	2020: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
+-	2020: Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
+-	2020: Award of Physician Scientist: Yuanta Cultural and Educational Foundation 
+-	2019: ASH Abstract Achievement Award, 61st Congress of American Society of Hematology
+-	2019: Travel Award, Asia-Pacific BMT 2019 and International Congress of BMT 2019
+-	2019: Travel Award, 81st Annual Meeting of Japanese Society of Hematology
+-	2018: Travel Award, International Congress of BMT 2018
+-	2018: Award for Sysmex Precision Medicine (Annual Meeting of Taiwan Society of Hematology)
+-	2017: Award for Distinguished Scientific Paper (SCI) for Young Researcher (Annual Meeting of Taiwan Society of Hematology)
+-	2016: Travel Award, 78th Annual Meeting of Japanese Society of Hematology
+-	2016: Award for Distinguished Scientific Research (Master Program, National Taiwan University, College of Medicine)
+-	2015: Travel Award, 77th Annual Meeting of Japanese Society of Hematology
+-	2015: Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
+-	2014: ASH Abstract Achievement Award, 56th Congress of American Society of Hematology
+-	2014: Award for Distinguished Oral Presentation (Annual Meeting of Taiwan Society of Hematology)
+-	2014: Award for Best Abstract, 5th International Hematologic Malignancies Conference: Bridging the Gap
+-	2011: Award for Best Resident, 林和惠醫師紀念基金會

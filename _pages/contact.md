@@ -1,4 +1,5 @@
 ---
+title: "Contact"
 permalink: /contact/
 excerpt: "Contact me"
 author_profile: true
